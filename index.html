@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hypocalcemia & Nephrology</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #fff;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11,16,32,0.95);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1100px;
+      margin: auto;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      background: #22d3ee;
+      color: #06263d;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 28px 18px 10px;
+    }
+    .hero-box {
+      background: linear-gradient(135deg, rgba(34,211,238,0.12), rgba(59,130,246,0.12));
+      border: 1px solid rgba(34,211,238,0.2);
+      border-radius: 24px;
+      padding: 28px;
+    }
+    .hero-box h2 {
+      margin: 0 0 10px;
+      font-size: 38px;
+      line-height: 1.1;
+    }
+    .hero-box p {
+      margin: 0;
+      color: #dbeafe;
+      font-size: 17px;
+      max-width: 800px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px;
+    }
+    .slide {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #11182d;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+      overflow: hidden;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+    .slide-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+    .slide-content {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #22d3ee;
+      color: #06263d;
+      font-weight: bold;
+      padding: 7px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .slide-content h3 {
+      margin: 0 0 10px;
+      font-size: 31px;
+    }
+    .slide-content p {
+      color: #cbd5e1;
+      margin-top: 0;
+    }
+    .slide-content ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+      line-height: 1.8;
+      color: #f8fafc;
+      font-size: 17px;
+    }
+    .footer {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 18px 40px;
+      color: #94a3b8;
+      text-align: center;
+    }
+    @media (max-width: 800px) {
+      .slide {
+        grid-template-columns: 1fr;
+      }
+      .hero-box h2 {
+        font-size: 28px;
+      }
+      .slide-content h3 {
+        font-size: 25px;
+      }
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>Hypocalcemia & Nephrology</h1>
+        <p>Comprehensive Review • Clinical Features • CKD Link</p>
+      </div>
+      <a class="btn" href="#slides">Open Presentation</a>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="hero-box">
+      <h2>Hypocalcemia & Nephrology</h2>
+      <p>
+        A clean presentation website covering calcium physiology, causes of hypocalcemia,
+        chronic kidney disease connection, diagnosis, management, and clinical integration.
+      </p>
+    </div>
+  </section>
+
+  <main id="slides" class="container">
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80" alt="Medical presentation">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 1</span>
+        <h3>Hypocalcemia & Nephrology</h3>
+        <p>Comprehensive Review • Pathophysiology, Clinical Features & CKD Link</p>
+        <ul>
+          <li>Clinical overview of hypocalcemia and its nephrology connection</li>
+          <li>Focus on calcium regulation, CKD effects, diagnosis, and management</li>
+          <li>Presented in website format for easy viewing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" alt="Calcium physiology">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 2</span>
+        <h3>1. Calcium Physiology</h3>
+        <ul>
+          <li>Normal serum calcium: 8.5–10.5 mg/dL</li>
+          <li>Ionized calcium is the biologically active form</li>
+          <li>About 45% of calcium is bound to albumin</li>
+          <li>Regulated by PTH, vitamin D, kidneys, and bone</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=1200&q=80" alt="Homeostasis">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 3</span>
+        <h3>Calcium Homeostasis Mechanism</h3>
+        <ul>
+          <li>Low calcium stimulates PTH secretion</li>
+          <li>PTH increases renal calcium reabsorption</li>
+          <li>PTH promotes calcium release from bone</li>
+          <li>Kidneys activate vitamin D to improve GI calcium absorption</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80" alt="Classification">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 4</span>
+        <h3>Definition & Classification</h3>
+        <ul>
+          <li>Mild: 8–8.5 mg/dL</li>
+          <li>Moderate: 7–8 mg/dL</li>
+          <li>Severe: less than 7 mg/dL</li>
+          <li>Correct total calcium if albumin is low</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1200&q=80" alt="Causes">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 5</span>
+        <h3>2. Causes of Hypocalcemia</h3>
+        <ul>
+          <li>Hypoparathyroidism</li>
+          <li>Vitamin D deficiency</li>
+          <li>Chronic kidney disease</li>
+          <li>Acute pancreatitis</li>
+          <li>Massive blood transfusion</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1516549655669-df6d4f5d8d8b?auto=format&fit=crop&w=1200&q=80" alt="Clinical manifestations">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 6</span>
+        <h3>Clinical Manifestations</h3>
+        <ul>
+          <li>Tetany with Trousseau and Chvostek signs</li>
+          <li>Muscle cramps</li>
+          <li>Seizures</li>
+          <li>Laryngospasm</li>
+          <li>Prolonged QT interval</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80" alt="ECG">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 7</span>
+        <h3>ECG Changes</h3>
+        <ul>
+          <li>Prolonged QT interval</li>
+          <li>Delayed ventricular repolarization</li>
+          <li>Risk of torsades de pointes</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&w=1200&q=80" alt="CKD">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 8</span>
+        <h3>3. Hypocalcemia in CKD</h3>
+        <ul>
+          <li>Reduced GFR lowers calcitriol production</li>
+          <li>Phosphate retention increases in CKD</li>
+          <li>Phosphate binds calcium</li>
+          <li>Result: hypocalcemia</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=80" alt="Hyperparathyroidism">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 9</span>
+        <h3>Secondary Hyperparathyroidism</h3>
+        <ul>
+          <li>Hypocalcemia stimulates PTH</li>
+          <li>Persistent elevation in CKD</li>
+          <li>Parathyroid hyperplasia develops</li>
+          <li>Leads to CKD-MBD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1576671081837-49000212a370?auto=format&fit=crop&w=1200&q=80" alt="Complications">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 10</span>
+        <h3>CKD-MBD Complications</h3>
+        <ul>
+          <li>Renal osteodystrophy</li>
+          <li>Bone fractures</li>
+          <li>Vascular calcification</li>
+          <li>Increased cardiovascular mortality</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80" alt="Diagnosis">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 11</span>
+        <h3>4. Diagnosis</h3>
+        <ul>
+          <li>Total and ionized calcium</li>
+          <li>Serum phosphate</li>
+          <li>PTH levels</li>
+          <li>Vitamin D levels</li>
+          <li>Renal function tests</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1580281657527-47bfaa1f92d5?auto=format&fit=crop&w=1200&q=80" alt="Management">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 12</span>
+        <h3>Management</h3>
+        <ul>
+          <li>Acute: IV calcium gluconate</li>
+          <li>Chronic: oral calcium supplements</li>
+          <li>Vitamin D / Calcitriol</li>
+          <li>Phosphate binders in CKD</li>
+          <li>Dialysis optimization</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1200&q=80" alt="Clinical case">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 13</span>
+        <h3>Clinical Case Integration</h3>
+        <ul>
+          <li>CKD stage 4 patient</li>
+          <li>Low calcium + high phosphate + high PTH</li>
+          <li>Diagnosis: secondary hyperparathyroidism</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1579684453377-46472aa6f2d9?auto=format&fit=crop&w=1200&q=80" alt="Conclusion">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 14</span>
+        <h3>Conclusion</h3>
+        <ul>
+          <li>Hypocalcemia is clinically significant</li>
+          <li>Strongly linked to kidney function</li>
+          <li>Early diagnosis prevents complications</li>
+          <li>Nephrology plays a central role</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide">
+      <div class="slide-image">
+        <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1200&q=80" alt="Presented by">
+      </div>
+      <div class="slide-content">
+        <span class="badge">Slide 15</span>
+        <h3>Presented By</h3>
+        <ul>
+          <li>Mahamad Braydi</li>
+          <li>Yousef Akel</li>
+          <li>Hadi Hmede</li>
+          <li>Moufid Ismail</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="footer">
+    Presentation website version of your hypocalcemia & nephrology topic.
+  </div>
+
+</body>
+</html>
